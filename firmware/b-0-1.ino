@@ -286,15 +286,15 @@ void loop() {
       moveForwardAndMonitor();
     } else if (leftDistance > rightDistance && leftDistance > safeDistance) {
       turnRight();
-      delay(800);
+      delay(950);
       moveForwardAndMonitor();
     } else if (rightDistance > safeDistance) {
       turnLeft();
-      delay(800);
+      delay(950);
       moveForwardAndMonitor();
     } else {
       moveBackward();
-      delay(2000);
+      delay(950);
       stopMotors();
     }
   }
